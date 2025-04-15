@@ -12,17 +12,18 @@ jobs:
     strategy:
       matrix:
         ruby: 
-          - 2.5
-          - 2.6
-          - 2.7
+          - 3.2
+          # - 2.6
+          # - 2.7
         gemfile:
           - railsmaster
-          - rails6
-          - rails50
-          - rails51
+          - rails8
+          - rails7
+          # - rails50
+          # - rails51
           # - rails5001
-          - rspec4rails5
-          - rspec4rails6
+          # - rspec4rails5
+          # - rspec4rails6
     name: Ruby ${{ matrix.ruby }} ${{ matrix.gemfile }}
     steps:
       - uses: actions/checkout@v2
